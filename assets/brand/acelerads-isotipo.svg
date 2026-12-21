@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 56 40" role="img" aria-label="Acelerads">
+  <!-- Aproximación del isotipo de Acelerads (pierna blanca + pierna amarilla). Sustituir por el SVG oficial. -->
+  <path fill="#F5F5F0" d="M0 40 16.5 0H27L10.5 40Z"/>
+  <path fill="#FFDA00" d="M29 0h10.5L56 40H45.5Z"/>
+</svg>
