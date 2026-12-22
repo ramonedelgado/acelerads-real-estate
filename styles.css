@@ -347,7 +347,8 @@ strong, b { font-weight: var(--w-strong); }
 }
 .card:hover { transform: translateY(-4px); box-shadow: 0 22px 44px -26px rgba(0,0,0,.35); }
 .card:hover::after { transform: skewX(var(--skew)) translateX(0); }
-.card__n { font-family: var(--font-display); font-weight: 100; font-size: 2.6rem; line-height: 1; color: var(--muted); }
+.card__i { display: block; line-height: 0; color: var(--ink); }
+.card__i svg { width: 46px; height: 46px; fill: none; stroke: currentColor; stroke-width: 1.2; stroke-linecap: round; stroke-linejoin: round; }
 .card h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.4rem; line-height: 1.1; padding-right: 30px; }
 .card p { color: var(--ink-2); font-size: .97rem; }
 .note {
