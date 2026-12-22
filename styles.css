@@ -186,14 +186,13 @@ strong, b { font-weight: var(--w-strong); }
 @media (min-width: 960px) { .nav__links { display: flex; } }
 @media (max-width: 420px) { .nav .btn--sm { padding: 0 14px; font-size: .78rem; } }
 
-.logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #F5F5F0; }
-.logo__mark { width: 38px; height: auto; }
-.logo__text { display: flex; flex-direction: column; font-family: var(--font-display); line-height: .95; }
-.logo__text b { font-weight: 700; font-size: 1.15rem; letter-spacing: -.01em; }
-.logo__text span { font-weight: 700; font-size: .78rem; color: #CFCFCA; }
-.logo--lg .logo__mark { width: 56px; }
-.logo--lg .logo__text b { font-size: 1.6rem; }
-.logo--lg .logo__text span { font-size: 1rem; }
+.logo { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF; }
+.logo__mark { width: 44px; height: auto; flex: none; }
+.logo__text { display: flex; flex-direction: column; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; line-height: 1; letter-spacing: -.005em; }
+.logo__text b, .logo__text span { font-weight: 700; }
+.logo--lg { gap: 16px; }
+.logo--lg .logo__mark { width: 64px; }
+.logo--lg .logo__text { font-size: 1.65rem; }
 
 /* ---------- Hero ---------- */
 .hero {

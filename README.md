@@ -40,7 +40,7 @@ Todo el copy sale de [acelerads.com](https://acelerads.com/), reescrito en corto
 
 ## Pendientes
 
-- **Isotipo oficial.** `assets/brand/acelerads-isotipo.svg` es una aproximación (pierna blanca + pierna amarilla) dibujada a partir de la caja del curso. Sustituir por el SVG oficial.
+- **Logo en vector.** `assets/brand/acelerads-isotipo.svg` (barra blanca + “A” amarilla con muesca) está redibujado del logo impreso en la caja del curso, y el texto “Acelerads / Real Estate.” va en Gantari Bold. Sustituir por el SVG/PNG oficial cuando esté disponible.
 - **Video de presentación.** La sección tiene un placeholder (`.video`). Cuando exista la URL, cambia el `div.video` por un `<iframe>` o `<video>` con la misma clase.
 - **Formulario → CRM.** Valida en el navegador y muestra la confirmación, pero **todavía no envía datos**. Edita `sendLead(data)` en `script.js` (hay un ejemplo de `fetch`). Recibe `{ nombre, whatsapp, email, rol, duda, origen: 'landing-acelerads', fecha }`. Las opciones de “Rol” se definieron a partir de los perfiles de “¿Para quién es?”; ajústalas si el CRM usa otras.
 - **Ecosistema AT23.** Las cajas de Asesor Digital, Estrategia de Comercialización Inmobiliaria y CRM para el Sector Inmobiliario se presentan como “más entrenamientos”, sin decir si están incluidos en la compra. Si son bonos, cambiar el eyebrow y el titular de esa sección.
