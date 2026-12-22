@@ -113,15 +113,16 @@ strong, b { font-weight: var(--w-strong); }
 /* ---------- Tipografía display ---------- */
 .display {
   font-family: var(--font-display);
-  line-height: .95;
-  letter-spacing: -.01em;
+  text-transform: uppercase;
+  line-height: .8;      /* interlineado al ras: las mayúsculas casi se tocan */
+  letter-spacing: 0;    /* interletrado neutro */
   text-wrap: balance;
 }
 .display .l { font-weight: var(--w-thin); }
 .display .b { font-weight: var(--w-bold); }
-.display--hero { font-size: clamp(2.5rem, 5.2vw, 4.5rem); }
-.display--xl { font-size: clamp(2.3rem, 5.6vw, 4.2rem); }
-.display--lg { font-size: clamp(2rem, 4.4vw, 3.4rem); }
+.display--hero { font-size: clamp(2.3rem, 4.8vw, 4.2rem); }
+.display--xl { font-size: clamp(2rem, 5vw, 3.8rem); }
+.display--lg { font-size: clamp(1.8rem, 4vw, 3.1rem); }
 .display--hero > span { display: block; }
 
 /* .hl: sin resaltado (se mantiene la clase por si se quiere volver a marcar una palabra) */

@@ -19,7 +19,7 @@ Para verla, abre `index.html` en el navegador (o sirve la carpeta con `python3 -
 
 | Uso | Fuente | Peso |
 |---|---|---|
-| Titulares | Gantari (local, `assets/fonts/`) | Thin 100 y Bold 700, mezclados en cada titular |
+| Titulares | Gantari (local, `assets/fonts/`) | Thin 100 y Bold 700 mezclados; en MAYÚSCULAS, letter-spacing 0 y line-height .8 (al ras) |
 | Texto regular | Raleway (Google Fonts) | Light 300 |
 | Acentos y resaltados | Raleway | Bold 700 (`<strong>`) |
 
