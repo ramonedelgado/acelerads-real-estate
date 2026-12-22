@@ -31,9 +31,8 @@ Tokens en `:root` (inicio de `styles.css`):
 
 - `--yellow #FFDA00`: amarillo Acelerads (tomado de acelerads.com). Botones, eyebrows, banda de cifras.
 - `--bg #0A0A0A`: base oscura, como la caja del curso.
-- `--skew -24deg`: inclinación del paralelogramo de la marca. Se usa en botones, `.hl` (resaltado de palabra), viñetas y fondos de imagen.
+- `--skew -24deg`: inclinación del paralelogramo de la marca. Se usa en viñetas, etiquetas y fondos de imagen. Los botones son redondeados (píldora), sin inclinación.
 - `.theme-light`: añádela a una `<section>` para pasarla a fondo claro (`#F5F4EE`). Las ilustraciones isométricas tienen trazo oscuro, por eso van en secciones claras o dentro de `.ilus-panel` en las oscuras.
-- `.hl`: resaltado amarillo inclinado detrás de una palabra (“la venta”, “Real Estate?”, “tus proyectos.”).
 
 ## Contenido
 
