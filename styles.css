@@ -367,11 +367,8 @@ strong, b { font-weight: var(--w-strong); }
 }
 .reason p { color: var(--ink-2); }
 .reason strong { color: var(--ink); }
-.reason__i {
-  width: 52px; height: 52px; display: grid; place-items: center;
-  background: var(--yellow); clip-path: polygon(22% 0, 100% 0, 78% 100%, 0 100%);
-}
-.reason__i svg { width: 24px; fill: none; stroke: var(--on-yellow); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.reason__i { display: block; line-height: 0; }
+.reason__i svg { width: 40px; height: 40px; fill: none; stroke: var(--yellow); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ---------- Pilares ---------- */
 .pillars { display: grid; gap: 0; width: 100%; counter-reset: p; border-top: 1px solid var(--line); }
