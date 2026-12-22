@@ -9,7 +9,7 @@ index.html          estructura y contenido (15 secciones)
 styles.css          tokens, layout mobile first, animaciones
 script.js           nav, aparición al scroll, conteo de cifras, formulario
 assets/fonts/       Gantari Thin y Bold (titulares)
-assets/brand/       isotipo de Acelerads y "powered by at23"
+assets/brand/       logo e isotipo oficiales de Acelerads y "powered by at23"
 assets/img/         hero, cajas de cursos, instructor e ilustraciones isométricas
 ```
 
@@ -34,13 +34,22 @@ Tokens en `:root` (inicio de `styles.css`):
 - `--skew -24deg`: inclinación del paralelogramo de la marca. Se usa en viñetas, etiquetas y fondos de imagen. Los botones son redondeados (píldora), sin inclinación.
 - `.theme-light`: añádela a una `<section>` para pasarla a fondo claro (`#F5F4EE`). Las ilustraciones isométricas tienen trazo oscuro, por eso van en secciones claras o dentro de `.ilus-panel` en las oscuras.
 
+## Logo e isotipo
+
+Convertidos a SVG desde los PDF oficiales (`2502 - AcelerAds/Logo/PDF`), con sus colores exactos (`#FFDA00` y `#F9F9F9` / `#161616`):
+
+- `acelerads-logo.svg`: Logo II (para fondo oscuro). Se usa en la nav y el footer.
+- `acelerads-logo-color-claro.svg`: Logo I (para fondo claro). De reserva.
+- `acelerads-isotipo.svg`: Symbol II. Favicon y refuerzo de marca:
+  - marca de agua grande y recortada (`.brand-iso`, opacidad 7 %) en Meta Business Partner y en el formulario final;
+  - sello de la garantía (`.guarantee__seal`).
+
 ## Contenido
 
 Todo el copy sale de [acelerads.com](https://acelerads.com/), reescrito en corto. Sin precios, testimonios ni número de alumnos inventados.
 
 ## Pendientes
 
-- **Logo en vector.** `assets/brand/acelerads-isotipo.svg` (barra blanca + “A” amarilla con muesca) está redibujado del logo impreso en la caja del curso, y el texto “Acelerads / Real Estate.” va en Gantari Bold. Sustituir por el SVG/PNG oficial cuando esté disponible.
 - **Video de presentación.** La sección tiene un placeholder (`.video`). Cuando exista la URL, cambia el `div.video` por un `<iframe>` o `<video>` con la misma clase.
 - **Formulario → CRM.** Valida en el navegador y muestra la confirmación, pero **todavía no envía datos**. Edita `sendLead(data)` en `script.js` (hay un ejemplo de `fetch`). Recibe `{ nombre, whatsapp, email, rol, duda, origen: 'landing-acelerads', fecha }`. Las opciones de “Rol” se definieron a partir de los perfiles de “¿Para quién es?”; ajústalas si el CRM usa otras.
 - **Ecosistema AT23.** Las cajas de Asesor Digital, Estrategia de Comercialización Inmobiliaria y CRM para el Sector Inmobiliario se presentan como “más entrenamientos”, sin decir si están incluidos en la compra. Si son bonos, cambiar el eyebrow y el titular de esa sección.

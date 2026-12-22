@@ -186,13 +186,10 @@ strong, b { font-weight: var(--w-strong); }
 @media (min-width: 960px) { .nav__links { display: flex; } }
 @media (max-width: 420px) { .nav .btn--sm { padding: 0 14px; font-size: .78rem; } }
 
-.logo { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; color: #FFFFFF; }
-.logo__mark { width: 44px; height: auto; flex: none; }
-.logo__text { display: flex; flex-direction: column; font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; line-height: 1; letter-spacing: -.005em; }
-.logo__text b, .logo__text span { font-weight: 700; }
-.logo--lg { gap: 16px; }
-.logo--lg .logo__mark { width: 64px; }
-.logo--lg .logo__text { font-size: 1.65rem; }
+.logo { display: inline-flex; align-items: center; text-decoration: none; }
+.logo__img { height: 34px; width: auto; }
+.logo--lg .logo__img { height: 50px; }
+@media (max-width: 420px) { .logo__img { height: 28px; } }
 
 /* ---------- Hero ---------- */
 .hero {
@@ -501,14 +498,19 @@ strong, b { font-weight: var(--w-strong); }
   padding: 20px 22px; margin-top: 6px; width: 100%;
   border-radius: var(--r-md); background: #111; color: #F5F5F0;
 }
-.guarantee__seal {
-  width: 78px; height: 78px; border-radius: 50%; display: grid; place-items: center;
-  font-family: var(--font-display); font-weight: 700; font-size: 1.35rem;
-  background: var(--yellow); color: var(--on-yellow);
-  box-shadow: 0 0 0 6px rgba(255,218,0,.18);
-}
+.guarantee__seal { width: 64px; height: auto; margin: 0 4px; }
 .guarantee h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; line-height: 1.1; margin-bottom: 4px; }
 .guarantee p { font-size: .92rem; color: #BDBDB7; }
+
+/* ---------- Isotipo como marca de agua (Meta Partner y formulario final) ---------- */
+.brand-iso { position: absolute; z-index: 0; pointer-events: none; user-select: none; height: auto; opacity: .07; }
+.partner > .container, .final > .container { position: relative; z-index: 1; }
+.brand-iso--partner { width: min(760px, 120vw); right: -14%; top: 50%; transform: translateY(-50%); }
+.brand-iso--final { width: min(980px, 140vw); left: -18%; bottom: -16%; }
+@media (max-width: 899px) {
+  .brand-iso--partner { right: -40%; top: auto; bottom: -8%; transform: none; }
+  .brand-iso--final { left: -50%; bottom: -6%; }
+}
 
 /* ---------- Ecosistema AT23 ---------- */
 .eco { background: var(--bg); }
@@ -555,8 +557,8 @@ strong, b { font-weight: var(--w-strong); }
 /* ---------- Formulario final ---------- */
 .final {
   background:
-    linear-gradient(115deg, transparent 0 62%, rgba(255,218,0,.07) 62% 74%, transparent 74%),
     var(--bg-tint);
+  overflow: hidden;
   border-top: 1px solid var(--line);
 }
 .final__inner { display: grid; gap: 44px; align-items: start; }
