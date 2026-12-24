@@ -4,19 +4,13 @@
   document.documentElement.classList.add('js');
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  /* ---------- Barra fija: aparece al dejar la portada ---------- */
-  var bar = document.getElementById('bar');
-  var opening = document.querySelector('.opening');
-  function onScroll() {
-    var limit = opening ? opening.offsetHeight * 0.7 : 200;
-    bar.classList.toggle('is-on', window.scrollY > limit);
-  }
+  /* ---------- Nav con fondo al hacer scroll ---------- */
+  var nav = document.getElementById('nav');
+  function onScroll() { nav.classList.toggle('is-scrolled', window.scrollY > 24); }
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* ---------- Aparición al scroll (se marca aquí para no ensuciar el HTML) ---------- */
-  document.querySelectorAll('.ts-flow > .piece > *:not(.brand-iso), .cards > .card, .reasons > li, .sessions > .session, .eco__grid > figure, .pillars > div, .urgent__list > div')
-    .forEach(function (el) { el.classList.add('reveal'); });
+  /* ---------- Aparición al scroll ---------- */
   var items = document.querySelectorAll('.reveal');
   if (reduce || !('IntersectionObserver' in window)) {
     items.forEach(function (el) { el.classList.add('is-in'); });
@@ -25,8 +19,9 @@
       entries.forEach(function (e) {
         if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
-    items.forEach(function (el) {
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    items.forEach(function (el, i) {
+      // Pequeño escalonado entre hermanos
       var sib = Array.prototype.indexOf.call(el.parentNode.children, el);
       el.style.transitionDelay = Math.min(sib, 5) * 70 + 'ms';
       io.observe(el);
