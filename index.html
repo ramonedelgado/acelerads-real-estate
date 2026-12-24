@@ -9,6 +9,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/brand/acelerads-isotipo.svg">
   <link rel="preload" href="assets/fonts/Gantari-Bold.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/fonts/Gantari-Thin.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/img/foto-skyline.jpg" as="image" fetchpriority="high">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@300;700&display=swap" rel="stylesheet">
@@ -18,171 +19,220 @@
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
 
-<!-- ============ NAV ============ -->
-<header class="nav" id="nav">
-  <div class="container nav__inner">
-    <a class="logo" href="#top" aria-label="Acelerads Real Estate, inicio">
-      <img class="logo__img" src="assets/brand/acelerads-logo.svg" alt="" width="1709" height="346">
+<!-- ============ FRANJA SUPERIOR ============ -->
+<div class="topline" aria-label="Agencia T23">
+  <div class="topline__l">
+    <a href="https://agenciat23.com" target="_blank" rel="noopener">Agencia T23</a>
+    <span class="topline__sep" aria-hidden="true">|</span>
+    <span class="topline__on">Acelerads Real Estate</span>
+  </div>
+  <div class="topline__r">
+    <span>Meta Business Partner</span>
+    <span class="topline__sep" aria-hidden="true">|</span>
+    <span>CDMX <time id="clock">--:--:--</time></span>
+  </div>
+</div>
+
+<!-- ============ BARRA ============ -->
+<header class="bar" id="bar">
+  <div class="bar__pill">
+    <a class="bar__logo" href="#top" aria-label="Acelerads Real Estate, inicio">
+      <img src="assets/brand/acelerads-logo.svg" alt="" width="1709" height="346">
     </a>
-    <nav class="nav__links" aria-label="Secciones">
-      <a href="#para-quien">Para quién</a>
-      <a href="#temario">Temario</a>
-      <a href="#sesiones">Sesiones</a>
-      <a href="#instructor">Instructor</a>
-      <a href="#faq">Preguntas</a>
-    </nav>
-    <a class="btn btn--sm" href="#informes">Solicita informes</a>
+    <div class="bar__r">
+      <button class="bar__menu" id="menu-btn" type="button" aria-expanded="false" aria-controls="menu">
+        <span>Menú</span>
+        <span class="bar__burger" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
+      <a class="btn btn--sm" href="#informes">Solicita informes</a>
+    </div>
   </div>
 </header>
+
+<!-- ============ MENÚ ============ -->
+<div class="menu" id="menu" hidden>
+  <nav class="menu__nav" aria-label="Secciones">
+    <a href="#programa"><span class="menu__k">Programa</span><span class="menu__t">Entrenamiento</span></a>
+    <a href="#para-quien"><span class="menu__k">Perfiles</span><span class="menu__t">Para quién</span></a>
+    <a href="#temario"><span class="menu__k">3 módulos</span><span class="menu__t">Temario</span></a>
+    <a href="#sesiones"><span class="menu__k">Master class</span><span class="menu__t">Sesiones</span></a>
+    <a href="#instructor"><span class="menu__k">Luis Tenorio</span><span class="menu__t">Instructor</span></a>
+    <a href="#faq"><span class="menu__k">Dudas</span><span class="menu__t">Preguntas</span></a>
+  </nav>
+  <div class="menu__foot">
+    <a class="btn" href="#informes">Solicita informes <span aria-hidden="true">→</span></a>
+    <img src="assets/brand/powered-by-at23.svg" alt="Powered by at23" width="193" height="22">
+  </div>
+</div>
 
 <main id="main">
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
-  <div class="hero__grid-bg" aria-hidden="true"></div>
-  <div class="container hero__inner">
-    <div class="hero__copy">
-      <p class="eyebrow reveal">Para digital marketers, agencias y equipos de marketing en desarrollos</p>
-      <h1 class="display display--hero reveal">
-        <span class="l">Genera prospectos y citas que</span>
-        <span class="b">aceleran <span class="hl">la venta</span></span>
-        <span class="l">de proyectos inmobiliarios.</span>
-      </h1>
-      <p class="lead reveal">Conquista el mercado inmobiliario: <strong>domina la generación de prospectos calificados en menos de 1 día.</strong></p>
-      <ul class="chips reveal" aria-label="Características">
-        <li><span class="dot" aria-hidden="true"></span>Acceso inmediato</li>
-        <li><span class="dot" aria-hidden="true"></span>+5 h 45 min de entrenamiento</li>
-        <li><span class="dot" aria-hidden="true"></span>100% marketing inmobiliario</li>
-      </ul>
-      <div class="hero__cta reveal">
+  <div class="hero__media" aria-hidden="true">
+    <img src="assets/img/foto-skyline.jpg" alt="" width="2000" height="1498" fetchpriority="high" data-parallax="0.25">
+  </div>
+  <div class="hero__shade" aria-hidden="true"></div>
+
+  <div class="hero__inner">
+    <h1 class="display hero__title" data-lines>
+      <span class="b">Genera prospectos</span>
+      <span class="b">y citas que</span>
+      <span class="l">aceleran la venta</span>
+      <span class="l">de proyectos inmobiliarios.</span>
+    </h1>
+
+    <div class="hero__card glass" data-intro>
+      <div class="hero__row">
+        <span class="label">Entrenamiento en video</span>
+        <span class="label">México · Latinoamérica</span>
+      </div>
+      <p>Conquista el mercado inmobiliario: <strong>domina la generación de prospectos calificados en menos de 1 día.</strong></p>
+      <div class="hero__cta">
         <a class="btn" href="#informes">Solicita informes <span aria-hidden="true">→</span></a>
-        <a class="btn btn--ghost" href="#temario">Ver el temario</a>
+        <a class="btn btn--ghost" href="#temario">Ver el temario <span aria-hidden="true">↓</span></a>
       </div>
     </div>
-    <div class="hero__media reveal">
-      <img src="assets/img/hero-edificio.webp" alt="Edificio residencial moderno flotando sobre una mano abierta, con un paralelogramo amarillo detrás" width="1223" height="1252" fetchpriority="high">
-      <div class="badge badge--float">
-        <span class="badge__k">Meta</span>
-        <span class="badge__v">Business Partner</span>
-      </div>
-    </div>
+
+    <ul class="hero__facts" data-intro aria-label="Características">
+      <li>Acceso inmediato</li>
+      <li>+5 h 45 min</li>
+      <li>100% inmobiliario</li>
+    </ul>
+    <a class="hero__scroll" href="#programa" data-intro><span>Desliza</span><i aria-hidden="true"></i></a>
   </div>
 </section>
 
-<!-- ============ CIFRAS ============ -->
-<section class="stats" aria-label="El entrenamiento en cifras">
-  <div class="container stats__grid">
-    <div class="stat"><span class="stat__n" data-count="3">3</span><span class="stat__l">módulos en video Full HD</span></div>
-    <div class="stat"><span class="stat__n" data-count="24">24</span><span class="stat__l">lecciones paso a paso</span></div>
-    <div class="stat"><span class="stat__n" data-count="3">3</span><span class="stat__l">master class de aceleración</span></div>
-    <div class="stat"><span class="stat__n">&lt;1<small>día</small></span><span class="stat__l">para volverte profesional</span></div>
-  </div>
-</section>
-
-<!-- ============ ENTRENAMIENTO PREMIUM ============ -->
-<section class="section premium">
-  <div class="container split">
-    <div class="split__media reveal">
-      <div class="slant-bg" aria-hidden="true"></div>
-      <img src="assets/img/caja-acelerads.webp" alt="Caja del curso online Acelerads Real Estate: Domina la generación de prospectos para bienes raíces" width="1111" height="1008" loading="lazy">
-    </div>
-    <div class="split__copy">
-      <p class="eyebrow reveal">Entrenamiento premium · acceso inmediato</p>
-      <h2 class="display display--lg reveal"><span class="l">Conviértete en</span> <span class="b">profesional</span> <span class="l">en menos de 1 día.</span></h2>
-      <p class="reveal">Genera por ti mismo o con tu equipo un <strong>alto flujo de prospectos y citas</strong> de personas interesadas en tus propiedades o las de tus clientes. Maximiza resultados y aprende <strong>automatización de marketing inmobiliario.</strong></p>
+<!-- ============ MANIFIESTO / PROGRAMA ============ -->
+<section class="manifest paper" id="programa">
+  <div class="wrap manifest__grid">
+    <figure class="frame manifest__media reveal">
+      <img src="assets/img/foto-ejecutivo-tablet.jpg" alt="Ejecutivo sonriente revisando resultados en una tableta frente a un edificio de cristal" width="2000" height="1333" loading="lazy" data-parallax="0.12">
+    </figure>
+    <div class="manifest__copy">
+      <p class="label label--line reveal">Entrenamiento premium · acceso inmediato</p>
+      <h2 class="display display--lg" data-lines><span class="l">Conviértete en</span> <span class="b">profesional</span> <span class="l">en menos de 1 día.</span></h2>
+      <p class="statement" data-fill>Genera por ti mismo o con tu equipo un alto flujo de prospectos y citas de personas interesadas en tus propiedades o las de tus clientes.</p>
+      <p class="reveal">Maximiza resultados y aprende <strong>automatización de marketing inmobiliario</strong>, con metodologías probadas y 100% enfocadas al sector.</p>
       <ul class="ticks reveal">
         <li>100% enfocado en marketing inmobiliario</li>
         <li>Metodologías probadas para generar resultados</li>
         <li>Para crecer en tu carrera o conseguir más clientes como trabajador, freelance o agencia</li>
       </ul>
-      <a class="btn reveal" href="#temario">Ver el temario <span aria-hidden="true">→</span></a>
-    </div>
-  </div>
-
-  <!-- Video de presentación: placeholder hasta tener la URL del video -->
-  <div class="container">
-    <div class="video reveal" role="img" aria-label="Espacio para el video de presentación">
-      <div class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
-      <p class="video__t"><span class="l">No te pierdas el</span> <b>video de presentación</b></p>
-      <p class="video__s">Spot Acelerads Real Estate</p>
+      <dl class="stats">
+        <div class="reveal"><dt>Módulos en video Full HD</dt><dd data-count="3">3</dd></div>
+        <div class="reveal"><dt>Lecciones paso a paso</dt><dd data-count="24">24</dd></div>
+        <div class="reveal"><dt>Master class de aceleración</dt><dd data-count="3">3</dd></div>
+        <div class="reveal"><dt>Para volverte profesional</dt><dd class="is-y">&lt;1<small>día</small></dd></div>
+      </dl>
     </div>
   </div>
 </section>
 
-<!-- ============ PARA QUIÉN ============ -->
-<section class="section theme-light" id="para-quien">
-  <div class="container">
-    <div class="head head--split">
-      <div>
-        <p class="eyebrow reveal">¿Para quién es?</p>
-        <h2 class="display display--xl reveal"><span class="l">Hecho para quien</span> <span class="b">hace marketing</span> <span class="l">inmobiliario.</span></h2>
-      </div>
-      <img class="head__ilus reveal" src="assets/img/ilus-equipo-tablero.png" alt="" width="786" height="962" loading="lazy">
-    </div>
+<!-- ============ VIDEO ============ -->
+<!-- Video de presentación: placeholder hasta tener la URL del video -->
+<section class="vband" aria-label="Video de presentación">
+  <div class="vband__media" aria-hidden="true">
+    <img src="assets/img/foto-oficina-tablet.jpg" alt="" width="2000" height="1055" loading="lazy" data-parallax="0.2">
+  </div>
+  <div class="vband__inner">
+    <p class="label reveal">Spot Acelerads Real Estate</p>
+    <h2 class="display display--lg" data-lines><span class="l">No te pierdas el</span> <span class="b">video de presentación</span></h2>
+    <span class="vband__play reveal" role="img" aria-label="Espacio reservado para el video de presentación"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+  </div>
+</section>
 
-    <p class="group-label reveal">Imperdible para</p>
-    <div class="cards cards--3">
-      <article class="card reveal">
+<!-- ============ PARA QUIÉN ============ -->
+<section class="who paper" id="para-quien">
+  <div class="wrap">
+    <div class="divider reveal"><span class="label">¿Para quién es?</span></div>
+    <div class="head">
+      <h2 class="display display--xl" data-lines><span class="l">Hecho para quien</span> <span class="b">hace marketing</span> <span class="l">inmobiliario.</span></h2>
+      <p class="reveal">Seis perfiles que sacan el máximo provecho. Desliza el carrusel para conocerlos.</p>
+    </div>
+  </div>
+
+  <div class="rail" data-rail>
+    <div class="rail__track" tabindex="0" aria-label="Perfiles: desliza horizontalmente">
+      <article class="card">
+        <span class="card__tag">Imperdible para</span>
         <span class="card__i" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="1.5"/><path d="M2 20h20"/><path d="M7 13l3-3 2.5 2L17 7.5"/><path d="M14 7.5h3v3"/></svg></span>
         <h3>Dueños de agencias digitales</h3>
         <p>Agencias con clientes en el sector inmobiliario, o que quieren entrar al nicho, <strong>aumentar resultados y facturación.</strong></p>
       </article>
-      <article class="card reveal">
+      <article class="card">
+        <span class="card__tag">Imperdible para</span>
         <span class="card__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2 21h20"/><path d="M4 21V8l7-4v17"/><path d="M11 21V10l9 3v8"/><path d="M7 9v.5M7 12.5v.5M7 16v.5M14.5 15v.5M17 15v.5M14.5 18v.5M17 18v.5"/></svg></span>
         <h3>Desarrollos inmobiliarios</h3>
         <p>Desarrollos con departamento de marketing que quieren <strong>generar sus propios prospectos</strong> de forma rentable y con control total de resultados.</p>
       </article>
-      <article class="card reveal">
+      <article class="card">
+        <span class="card__tag">Imperdible para</span>
         <span class="card__i" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4.5"/><circle cx="11" cy="13" r="1"/><path d="M11 13l8-8"/><path d="M16 3.5V6.5h3l2.5-2.5h-3V1z"/></svg></span>
         <h3>Media buyers y freelancers</h3>
         <p>Traffickers y freelancers que buscan especializarse en prospección, <strong>escalar a agencia</strong> o aumentar radicalmente sus ingresos.</p>
       </article>
-    </div>
-
-    <p class="group-label reveal">Perfecto para</p>
-    <div class="cards cards--3">
-      <article class="card reveal">
+      <article class="card">
+        <span class="card__tag">Perfecto para</span>
         <span class="card__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10v4a1 1 0 0 0 1 1h2l7 4.5V4.5L6 9H4a1 1 0 0 0-1 1z"/><path d="M6.5 15l1 5h2.5l-1-4.2"/><path d="M16.5 9a3.5 3.5 0 0 1 0 6"/><path d="M19 6.5a7 7 0 0 1 0 11"/></svg></span>
         <h3>Profesionales del marketing</h3>
         <p>Quienes atienden clientes inmobiliarios o quieren entrar con éxito al sector y <strong>dar un salto en su carrera.</strong></p>
       </article>
-      <article class="card reveal">
+      <article class="card">
+        <span class="card__tag">Perfecto para</span>
         <span class="card__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.8 10.6c.6.6.8 1.4.8 2.4h6c0-1 .2-1.8.8-2.4A6 6 0 0 0 12 3z"/><path d="M12 7.5v5M10.5 9.5l1.5-2 1.5 2"/></svg></span>
         <h3>Agencias creativas</h3>
         <p>Agencias o community managers cansados de cobrar poco, que quieren <strong>pasar al cobro por resultados.</strong></p>
       </article>
-      <article class="card reveal">
+      <article class="card">
+        <span class="card__tag">Perfecto para</span>
         <span class="card__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M2.5 13 9 7.5l6.5 5.5"/><path d="M4.5 11.5V21h9v-9.5"/><path d="M7.5 21v-4.5h3V21"/><path d="M15 3h6v6"/><path d="M21 3l-6.5 6.5"/><path d="M2 21h14"/></svg></span>
         <h3>Inmobiliarias en expansión</h3>
         <p>Inmobiliarias con experiencia que inician su expansión con <strong>personal o departamento de marketing interno.</strong></p>
       </article>
     </div>
+    <div class="wrap rail__ctrl">
+      <span class="rail__bar" aria-hidden="true"><i></i></span>
+      <span class="rail__count" aria-hidden="true"><b>01</b> / 06</span>
+      <button class="rail__btn" type="button" data-dir="-1" aria-label="Perfil anterior">←</button>
+      <button class="rail__btn rail__btn--fill" type="button" data-dir="1" aria-label="Perfil siguiente">→</button>
+    </div>
+  </div>
+
+  <div class="wrap">
     <p class="note reveal">Curso dirigido exclusivamente a agencias, media buyers y equipos de marketing. <strong>No apto para asesores inmobiliarios o brokers.</strong></p>
   </div>
 </section>
 
-<!-- ============ RAZONES ============ -->
-<section class="section">
-  <div class="container">
-    <div class="head">
-      <p class="eyebrow reveal">Razones para tomar Acelerads</p>
-      <h2 class="display display--xl reveal"><span class="l">Especialízate en el nicho</span> <span class="b">más rentable.</span></h2>
+<!-- ============ RAZONES (fondo fijo + tarjetas de vidrio) ============ -->
+<section class="stack ink" aria-labelledby="razones-t">
+  <div class="stack__bg" aria-hidden="true">
+    <img src="assets/img/foto-mapa-datos.jpg" alt="" width="2000" height="1121" loading="lazy">
+  </div>
+  <div class="stack__inner wrap">
+    <div class="stack__head">
+      <div class="divider divider--dark reveal"><span class="label">Razones para tomar Acelerads</span></div>
+      <h2 class="display display--xl" id="razones-t" data-lines><span class="l">Especialízate en el nicho</span> <span class="b">más rentable.</span></h2>
     </div>
-    <div class="reasons">
-      <article class="reason reveal">
-        <span class="reason__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19c3-1 5-3 6-6l5-5c2-2 3-4 3-5-1 0-3 1-5 3l-5 5c-3 1-5 3-6 6Zm9-9 0 0M4 14l-2 2 4 1 1 4 2-2"/></svg></span>
+    <div class="stack__cards">
+      <article class="glass gcard reveal">
+        <span class="gcard__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 19c3-1 5-3 6-6l5-5c2-2 3-4 3-5-1 0-3 1-5 3l-5 5c-3 1-5 3-6 6Zm9-9 0 0M4 14l-2 2 4 1 1 4 2-2"/></svg></span>
+        <h3>Abre puertas</h3>
         <p>Especializarte en publicidad digital inmobiliaria <strong>abre las puertas de tu carrera o agencia</strong> y lleva tus ingresos a otro nivel.</p>
       </article>
-      <article class="reason reveal">
-        <span class="reason__i" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+      <article class="glass gcard reveal">
+        <span class="gcard__i" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span>
+        <h3>Resultados consistentes</h3>
         <p>Implementarás sistemas de prospección que logran <strong>resultados consistentes</strong>: una gran ventaja competitiva.</p>
       </article>
-      <article class="reason reveal">
-        <span class="reason__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0ZM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg></span>
+      <article class="glass gcard reveal">
+        <span class="gcard__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0ZM7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4"/></svg></span>
+        <h3>Respaldo certificado</h3>
         <p>Lo imparte una agencia con clientes inmobiliarios en todo México y <strong>certificación Meta Business Partner.</strong></p>
       </article>
-      <article class="reason reveal">
-        <span class="reason__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21V8l6-4v17M10 21V10l10 3v8M3 21h18M14 15h2M14 18h2M6 11h2M6 14h2M6 17h2"/></svg></span>
+      <article class="glass gcard reveal">
+        <span class="gcard__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 21V8l6-4v17M10 21V10l10 3v8M3 21h18M14 15h2M14 18h2M6 11h2M6 14h2M6 17h2"/></svg></span>
+        <h3>Conquista el mercado</h3>
         <p>Es el mejor paso para conquistar el mercado: <strong>leads calificados en menos de 1 día.</strong></p>
       </article>
     </div>
@@ -190,78 +240,89 @@
 </section>
 
 <!-- ============ LO QUE LOGRARÁS ============ -->
-<section class="section theme-light">
-  <div class="container split split--rev">
-    <div class="split__copy">
-      <p class="eyebrow reveal">Lo que vas a lograr</p>
-      <h2 class="display display--lg reveal"><span class="l">Controla todo el proceso:</span> <span class="b">del clic a la cita.</span></h2>
+<section class="paths paper">
+  <div class="wrap">
+    <div class="divider reveal"><span class="label">Lo que vas a lograr</span></div>
+    <div class="head">
+      <h2 class="display display--xl" data-lines><span class="l">Controla todo el proceso:</span> <span class="b">del clic a la cita.</span></h2>
       <p class="reveal">Un entrenamiento único en su tipo: no solo enseña a generar prospectos de alta calidad, también a <strong>agendar citas y automatizar el seguimiento de ventas</strong>, ahorrando tiempo y presupuesto.</p>
-      <ol class="pillars">
-        <li class="reveal">
-          <h3>Publicidad que genera prospectos calificados</h3>
-          <p>Logra que los algoritmos se optimicen para encontrar <strong>personas con alta intención de compra.</strong></p>
-        </li>
-        <li class="reveal">
-          <h3>Seguimiento de ventas automatizado</h3>
-          <p>Diferencia tu desarrollo y tu servicio con un <strong>sistema de automatización de ventas.</strong></p>
-        </li>
-        <li class="reveal">
-          <h3>Solución de problemas</h3>
-          <p>Entiende qué factores hacen exitosa una campaña para que <strong>las ventas no paren de crecer.</strong></p>
-        </li>
-      </ol>
     </div>
-    <div class="split__media reveal">
-      <img src="assets/img/ilus-escritorio.png" alt="Ilustración de un escritorio con un monitor que muestra una gráfica circular y un ícono de 'me gusta'" width="786" height="833" loading="lazy">
-    </div>
+  </div>
+  <div class="paths__media" aria-hidden="true">
+    <img src="assets/img/foto-corredor.jpg" alt="" width="2000" height="980" loading="lazy" data-parallax="0.18">
+  </div>
+  <div class="wrap">
+    <ol class="paths__cards">
+      <li class="glass glass--light pcard reveal">
+        <span class="label">Prospección</span>
+        <h3>Publicidad que genera prospectos calificados</h3>
+        <p>Logra que los algoritmos se optimicen para encontrar <strong>personas con alta intención de compra.</strong></p>
+      </li>
+      <li class="glass glass--light pcard reveal">
+        <span class="label">Automatización</span>
+        <h3>Seguimiento de ventas automatizado</h3>
+        <p>Diferencia tu desarrollo y tu servicio con un <strong>sistema de automatización de ventas.</strong></p>
+      </li>
+      <li class="glass glass--light pcard reveal">
+        <span class="label">Optimización</span>
+        <h3>Solución de problemas</h3>
+        <p>Entiende qué factores hacen exitosa una campaña para que <strong>las ventas no paren de crecer.</strong></p>
+      </li>
+    </ol>
   </div>
 </section>
 
-<!-- ============ URGENCIA ============ -->
-<section class="section urgent">
-  <div class="container">
-    <div class="head head--split">
-      <div>
-        <p class="eyebrow reveal">El momento es ahora</p>
-        <h2 class="display display--xl reveal"><span class="l">¿Por qué es urgente dominar la publicidad digital en</span> <span class="b hl">Real Estate?</span></h2>
-      </div>
-      <div class="ilus-panel reveal"><img src="assets/img/ilus-velocimetro.png" alt="" width="599" height="721" loading="lazy"></div>
-    </div>
-    <div class="urgent__list">
-      <article class="u reveal">
-        <span class="u__n">01</span>
-        <div><h3>Es cara, pero no para quien sabe</h3><p>La publicidad digital sube de precio cada día. Para quien domina el método, <strong>sigue siendo una mina de oro.</strong></p></div>
-      </article>
-      <article class="u reveal">
-        <span class="u__n">02</span>
-        <div><h3>Internalizar da autonomía</h3><p>Formar a tu equipo en marketing inmobiliario <strong>evita comisiones altas</strong> y la dependencia de agencias externas sin nicho.</p></div>
-      </article>
-      <article class="u reveal">
-        <span class="u__n">03</span>
-        <div><h3>El proceso de compra es complejo</h3><p>Los prospectos pasan por etapas, dudas y comparaciones. <strong>Sin embudo ni seguimiento, los leads se pierden.</strong></p></div>
-      </article>
-      <article class="u reveal">
-        <span class="u__n">04</span>
-        <div><h3>La calidad del lead define la venta</h3><p>Preventa, lujo o terrenos: se necesitan leads con <strong>intención real de compra</strong>, no clics ni formularios vacíos.</p></div>
-      </article>
-      <article class="u reveal">
-        <span class="u__n">05</span>
-        <div><h3>El mercado premia la velocidad</h3><p>Lanza, pausa y optimiza campañas con agilidad, <strong>personalizando cada embudo</strong> a su producto y su público.</p></div>
-      </article>
+<!-- ============ URGENCIA (pasos con visual fijo) ============ -->
+<section class="steps ink">
+  <div class="wrap">
+    <div class="divider divider--dark reveal"><span class="label">El momento es ahora</span></div>
+    <h2 class="display display--xl steps__title" data-lines><span class="l">¿Por qué es urgente dominar la publicidad digital en</span> <span class="b y">Real Estate?</span></h2>
+    <div class="steps__grid">
+      <figure class="steps__visual reveal" aria-hidden="true">
+        <span class="corner corner--tl"></span><span class="corner corner--tr"></span><span class="corner corner--bl"></span><span class="corner corner--br"></span>
+        <img src="assets/img/foto-perfil-digital.jpg" alt="" width="2000" height="1000" loading="lazy">
+      </figure>
+      <ol class="steps__list">
+        <li class="step is-on">
+          <span class="step__i" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M14.5 9.2c-.5-.8-1.4-1.2-2.5-1.2-1.6 0-2.7.8-2.7 2s1 1.7 2.7 2 2.7.8 2.7 2-1.1 2-2.7 2c-1.2 0-2.1-.5-2.6-1.3M12 6.5V8M12 16v1.5"/></svg></span>
+          <h3>Es cara, pero no para quien sabe</h3>
+          <p>La publicidad digital sube de precio cada día. Para quien domina el método, <strong>sigue siendo una mina de oro.</strong></p>
+        </li>
+        <li class="step">
+          <span class="step__i" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.4-3.4 2.8-5.5 6-5.5s5.6 2.1 6 5.5"/><path d="M15.5 5.5a3 3 0 0 1 0 5.6M18 14.8c1.7.7 2.8 2.5 3 5.2"/></svg></span>
+          <h3>Internalizar da autonomía</h3>
+          <p>Formar a tu equipo en marketing inmobiliario <strong>evita comisiones altas</strong> y la dependencia de agencias externas sin nicho.</p>
+        </li>
+        <li class="step">
+          <span class="step__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 4h18l-7 8.5V19l-4 1.5v-8z"/></svg></span>
+          <h3>El proceso de compra es complejo</h3>
+          <p>Los prospectos pasan por etapas, dudas y comparaciones. <strong>Sin embudo ni seguimiento, los leads se pierden.</strong></p>
+        </li>
+        <li class="step">
+          <span class="step__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.8z"/></svg></span>
+          <h3>La calidad del lead define la venta</h3>
+          <p>Preventa, lujo o terrenos: se necesitan leads con <strong>intención real de compra</strong>, no clics ni formularios vacíos.</p>
+        </li>
+        <li class="step">
+          <span class="step__i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18a9 9 0 1 1 16 0"/><path d="M12 13l4-5"/><circle cx="12" cy="13" r="1.3"/><path d="M6.5 13H5M19 13h-1.5M12 6V7.5"/></svg></span>
+          <h3>El mercado premia la velocidad</h3>
+          <p>Lanza, pausa y optimiza campañas con agilidad, <strong>personalizando cada embudo</strong> a su producto y su público.</p>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
 
 <!-- ============ TEMARIO ============ -->
-<section class="section theme-light" id="temario">
-  <div class="container">
-    <div class="head head--split">
+<section class="syllabus paper" id="temario">
+  <div class="wrap">
+    <div class="divider reveal"><span class="label">Incluido en tu compra · curso online</span></div>
+    <div class="syllabus__head">
       <div>
-        <p class="eyebrow reveal">Incluido en tu compra · curso online</p>
-        <h2 class="display display--xl reveal"><span class="l">Temario</span> <span class="b">Acelerads.</span></h2>
+        <h2 class="display display--xxl" data-lines><span class="l">Temario</span> <span class="b">Acelerads.</span></h2>
         <p class="reveal">Accede de forma inmediata al inscribirte: <strong>videos en Full HD, diagramas y recursos de alto nivel.</strong></p>
       </div>
-      <img class="head__ilus head__ilus--box reveal" src="assets/img/caja-acelerads.webp" alt="" width="1111" height="1008" loading="lazy">
+      <img class="syllabus__box reveal" src="assets/img/caja-acelerads.webp" alt="Caja del curso online Acelerads Real Estate" width="1111" height="1008" loading="lazy" data-float="-0.08">
     </div>
 
     <div class="modules">
@@ -325,21 +386,18 @@
   </div>
 </section>
 
-<!-- ============ SESIONES DE ESTRATEGIA ============ -->
-<section class="section" id="sesiones">
-  <div class="container">
-    <div class="head head--split">
-      <div>
-        <p class="eyebrow reveal">Incluido en tu compra</p>
-        <h2 class="display display--xl reveal"><span class="l">3 master class de</span> <span class="b">aceleración.</span></h2>
-        <p class="reveal">Sesiones de estrategia para entender el proceso de venta inmobiliario de punta a punta.</p>
-      </div>
-      <div class="ilus-panel reveal"><img src="assets/img/ilus-mesa-estrategia.png" alt="" width="599" height="570" loading="lazy"></div>
+<!-- ============ SESIONES ============ -->
+<section class="sessions ink" id="sesiones">
+  <div class="wrap">
+    <div class="divider divider--dark reveal"><span class="label">Incluido en tu compra</span></div>
+    <div class="head">
+      <h2 class="display display--xl" data-lines><span class="l">3 master class de</span> <span class="b">aceleración.</span></h2>
+      <p class="reveal">Sesiones de estrategia para entender el proceso de venta inmobiliario de punta a punta.</p>
     </div>
-
-    <div class="sessions">
+    <div class="sessions__grid">
       <article class="session reveal">
-        <header><span class="session__k">Sesión 1</span><span class="session__d">1 h 19 min</span></header>
+        <p class="session__d">1<small>h</small> 19<small>min</small></p>
+        <span class="label">Sesión 1</span>
         <h3>Estrategias de marketing y ventas para el sector inmobiliario</h3>
         <ul>
           <li>Segmentación y targeting para generar leads calificados</li>
@@ -349,7 +407,8 @@
         </ul>
       </article>
       <article class="session reveal">
-        <header><span class="session__k">Sesión 2</span><span class="session__d">1 h 23 min</span></header>
+        <p class="session__d">1<small>h</small> 23<small>min</small></p>
+        <span class="label">Sesión 2</span>
         <h3>Segmentación y estructura de campañas inmobiliarias efectivas</h3>
         <ul>
           <li>Cómo definir y refinar públicos objetivo</li>
@@ -359,7 +418,8 @@
         </ul>
       </article>
       <article class="session reveal">
-        <header><span class="session__k">Sesión 3</span><span class="session__d">1 h 43 min</span></header>
+        <p class="session__d">1<small>h</small> 43<small>min</small></p>
+        <span class="label">Sesión 3</span>
         <h3>Estrategias avanzadas de marketing digital inmobiliario</h3>
         <ul>
           <li>Configuración y optimización de campañas en Meta</li>
@@ -373,42 +433,37 @@
 </section>
 
 <!-- ============ RUTA MÁS RÁPIDA ============ -->
-<section class="section theme-light">
-  <div class="container split">
-    <div class="split__media reveal">
-      <img src="assets/img/ilus-tablero.png" alt="Ilustración de una persona señalando un tablero amarillo con gráficas" width="599" height="721" loading="lazy">
-    </div>
-    <div class="split__copy">
-      <p class="eyebrow reveal">La ruta más rápida para dominar el mercado</p>
-      <h2 class="display display--lg reveal"><span class="l">Ahorra meses de</span> <span class="b">ensayo y error.</span></h2>
-      <p class="reveal">Evita errores costosos y aprende de <strong>proyectos reales que generaron leads calificados.</strong> Tu organización podrá crear o consolidar su estrategia digital sin depender de agencias de publicidad.</p>
-      <div class="duo">
-        <div class="duo__item reveal">
-          <h3>Anuncios y estrategias probadas</h3>
-          <p>Conocimiento validado con <strong>decenas de inmobiliarias y desarrollos</strong>, cientos de anuncios y millones de pesos invertidos.</p>
-        </div>
-        <div class="duo__item reveal">
-          <h3>Un activo de conocimiento</h3>
-          <p>¿Te falta tiempo? <strong>Capacita a tu equipo o a nuevos reclutas</strong> con la misma metodología y delega la ejecución sin curva de aprendizaje interminable.</p>
-        </div>
+<section class="route paper">
+  <div class="wrap route__inner">
+    <div class="divider reveal"><span class="label">La ruta más rápida para dominar el mercado</span></div>
+    <h2 class="display display--xxl" data-lines><span class="l">Ahorra meses de</span> <span class="b">ensayo y error.</span></h2>
+    <p class="statement statement--center" data-fill>Evita errores costosos y aprende de proyectos reales que generaron leads calificados. Tu organización podrá crear o consolidar su estrategia digital sin depender de agencias de publicidad.</p>
+    <div class="duo">
+      <div class="duo__item reveal">
+        <h3>Anuncios y estrategias probadas</h3>
+        <p>Conocimiento validado con <strong>decenas de inmobiliarias y desarrollos</strong>, cientos de anuncios y millones de pesos invertidos.</p>
       </div>
-      <a class="btn reveal" href="#informes">Solicitar información ahora <span aria-hidden="true">→</span></a>
+      <div class="duo__item reveal">
+        <h3>Un activo de conocimiento</h3>
+        <p>¿Te falta tiempo? <strong>Capacita a tu equipo o a nuevos reclutas</strong> con la misma metodología y delega la ejecución sin curva de aprendizaje interminable.</p>
+      </div>
     </div>
+    <a class="btn reveal" href="#informes">Solicitar información ahora <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
 <!-- ============ META BUSINESS PARTNER ============ -->
-<section class="section partner">
-  <img class="brand-iso brand-iso--partner" src="assets/brand/acelerads-isotipo.svg" alt="" aria-hidden="true" width="890" height="639" loading="lazy">
-  <div class="container partner__inner">
+<section class="partner ink">
+  <img class="brand-iso" src="assets/brand/acelerads-isotipo.svg" alt="" aria-hidden="true" width="890" height="639" loading="lazy" data-float="0.15">
+  <div class="wrap partner__inner">
     <div class="partner__seal reveal" aria-hidden="true">
       <span class="partner__ring"></span>
       <span class="partner__meta">Meta</span>
       <span class="partner__bp">Business<br>Partner</span>
     </div>
     <div>
-      <p class="eyebrow reveal">Lo imparte Agencia T23</p>
-      <h2 class="display display--lg reveal"><span class="l">Somos agencia</span> <span class="b">Meta Business Partner.</span></h2>
+      <div class="divider divider--dark reveal"><span class="label">Lo imparte Agencia T23</span></div>
+      <h2 class="display display--lg" data-lines><span class="l">Somos agencia</span> <span class="b">Meta Business Partner.</span></h2>
       <p class="reveal">Agencia líder en marketing digital para desarrollos inmobiliarios, especializada en <strong>generación de prospectos, citas y sistemas de venta y seguimiento</strong> para equipos comerciales en México y América Latina.</p>
       <ul class="partner__list">
         <li class="reveal"><strong>Tecnología de punta.</strong> Herramientas y recursos exclusivos de Meta para optimizar campañas.</li>
@@ -421,64 +476,81 @@
 </section>
 
 <!-- ============ TIPOS DE PROPIEDAD + GARANTÍA ============ -->
-<section class="section theme-light">
-  <div class="container split split--rev">
-    <div class="split__copy">
-      <p class="eyebrow reveal">Un embudo inmobiliario infalible</p>
-      <h2 class="display display--lg reveal"><span class="l">Estrategias efectivas para</span> <span class="b">cualquier propiedad.</span></h2>
+<section class="property paper">
+  <div class="wrap">
+    <div class="divider reveal"><span class="label">Un embudo inmobiliario infalible</span></div>
+    <div class="head">
+      <h2 class="display display--xl" data-lines><span class="l">Estrategias efectivas para</span> <span class="b">cualquier propiedad.</span></h2>
       <p class="reveal">Sea cual sea el tipo de propiedad que manejes, este método te ayuda a <strong>vender más rápido y de forma más rentable.</strong></p>
-      <ul class="tags reveal">
-        <li>Terrenos</li>
-        <li>Proyectos en preventa</li>
-        <li>Casas de lujo</li>
-        <li>Casas de nivel medio</li>
-        <li>Desarrollos inmobiliarios</li>
-        <li>Oficinas y consultorios</li>
-      </ul>
-      <div class="guarantee reveal">
-        <img class="guarantee__seal" src="assets/brand/acelerads-isotipo.svg" alt="" aria-hidden="true" width="890" height="639" loading="lazy">
-        <div>
-          <h3>Entrenamiento 100% garantizado</h3>
-          <p>Solicita informes y conocerás el detalle de la garantía en el siguiente paso.</p>
-        </div>
-      </div>
     </div>
-    <div class="split__media reveal">
-      <img src="assets/img/ilus-edificio-movil.png" alt="Ilustración de un edificio sobre un teléfono móvil con monedas, una llave y notificaciones" width="690" height="690" loading="lazy">
+  </div>
+  <div class="marquee" aria-label="Tipos de propiedad">
+    <ul class="marquee__row" data-drift="-1">
+      <li>Terrenos</li><li>Proyectos en preventa</li><li>Casas de lujo</li><li>Terrenos</li><li>Proyectos en preventa</li><li>Casas de lujo</li>
+    </ul>
+    <ul class="marquee__row marquee__row--b" data-drift="1">
+      <li>Casas de nivel medio</li><li>Desarrollos inmobiliarios</li><li>Oficinas y consultorios</li><li>Casas de nivel medio</li><li>Desarrollos inmobiliarios</li><li>Oficinas y consultorios</li>
+    </ul>
+  </div>
+  <div class="wrap">
+    <div class="guarantee reveal">
+      <img class="guarantee__seal" src="assets/brand/acelerads-isotipo.svg" alt="" aria-hidden="true" width="890" height="639" loading="lazy">
+      <div>
+        <h3>Entrenamiento 100% garantizado</h3>
+        <p>Solicita informes y conocerás el detalle de la garantía en el siguiente paso.</p>
+      </div>
+      <a class="btn" href="#informes">Solicita informes <span aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
 
 <!-- ============ ECOSISTEMA AT23 ============ -->
-<section class="section eco">
-  <div class="container">
-    <div class="head">
-      <p class="eyebrow reveal">Ecosistema de formación AT23</p>
-      <h2 class="display display--lg reveal"><span class="l">Más entrenamientos para</span> <span class="b">el sector inmobiliario.</span></h2>
-    </div>
+<section class="eco ink">
+  <div class="wrap">
+    <div class="divider divider--dark reveal"><span class="label">Ecosistema de formación AT23</span></div>
+    <h2 class="display display--lg" data-lines><span class="l">Más entrenamientos para</span> <span class="b">el sector inmobiliario.</span></h2>
     <div class="eco__grid">
       <figure class="eco__item reveal">
         <img src="assets/img/caja-asesor-digital.webp" alt="Caja de la masterclass Asesor Digital de AT23" width="955" height="1008" loading="lazy">
-        <figcaption><span>Masterclass</span>Asesor Digital</figcaption>
+        <figcaption><span class="label">Masterclass</span>Asesor Digital</figcaption>
       </figure>
       <figure class="eco__item reveal">
         <img src="assets/img/caja-comercializacion.webp" alt="Caja de la masterclass Estrategia de Comercialización Inmobiliaria de AT23" width="955" height="1008" loading="lazy">
-        <figcaption><span>Masterclass</span>Estrategia de Comercialización Inmobiliaria</figcaption>
+        <figcaption><span class="label">Masterclass</span>Estrategia de Comercialización Inmobiliaria</figcaption>
       </figure>
       <figure class="eco__item reveal">
         <img src="assets/img/caja-crm.webp" alt="Caja del entrenamiento comercial CRM para el Sector Inmobiliario de AT23" width="955" height="1008" loading="lazy">
-        <figcaption><span>Entrenamiento comercial</span>CRM para el Sector Inmobiliario</figcaption>
+        <figcaption><span class="label">Entrenamiento comercial</span>CRM para el Sector Inmobiliario</figcaption>
       </figure>
     </div>
   </div>
 </section>
 
+<!-- ============ INSTRUCTOR ============ -->
+<section class="instructor paper" id="instructor">
+  <div class="wrap instructor__grid">
+    <figure class="frame instructor__media reveal">
+      <img src="assets/img/instructor.webp" alt="Luis Tenorio, director de Agencia T23, sonriendo con saco negro" width="750" height="1200" loading="lazy" data-parallax="0.1">
+    </figure>
+    <div class="instructor__copy">
+      <div class="divider reveal"><span class="label">Comunicado del instructor</span></div>
+      <h2 class="display display--xl" data-lines><span class="l">Impartido por</span> <span class="b">Luis Tenorio.</span></h2>
+      <p class="instructor__role reveal">Director de <a href="https://agenciat23.com" target="_blank" rel="noopener">agenciat23.com</a></p>
+      <blockquote class="letter">
+        <p class="statement statement--sm" data-fill>Generar prospectos y citas de forma rentable y predecible para el sector inmobiliario es una habilidad que hoy, más que nunca, marca la diferencia.</p>
+        <p class="reveal">Diseñar y automatizar los embudos adecuados te permite dar resultados sobresalientes a tus clientes, o a tu propio proyecto, sin depender de agencias externas que no dominan este nicho.</p>
+        <p class="reveal">Aquí comparto el conocimiento que hemos perfeccionado con constructoras, desarrollos y agencias. <strong>Si estás listo para dominar la prospección inmobiliaria, te espero dentro.</strong></p>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
 <!-- ============ FAQ ============ -->
-<section class="section theme-light" id="faq">
-  <div class="container faq">
-    <div class="head">
-      <p class="eyebrow reveal">Preguntas frecuentes</p>
-      <h2 class="display display--xl reveal"><span class="l">Resolvemos</span> <span class="b">tus dudas.</span></h2>
+<section class="faq paper paper--2" id="faq">
+  <div class="wrap faq__grid">
+    <div class="faq__head">
+      <div class="divider reveal"><span class="label">Preguntas frecuentes</span></div>
+      <h2 class="display display--xl" data-lines><span class="l">Resolvemos</span> <span class="b">tus dudas.</span></h2>
     </div>
     <div class="faq__list">
       <details class="qa reveal">
@@ -509,38 +581,20 @@
   </div>
 </section>
 
-<!-- ============ INSTRUCTOR ============ -->
-<section class="section instructor" id="instructor">
-  <div class="container instructor__inner">
-    <div class="instructor__media reveal">
-      <div class="slant-bg" aria-hidden="true"></div>
-      <img src="assets/img/instructor.webp" alt="Luis Tenorio, director de Agencia T23, sonriendo con saco negro" width="750" height="1200" loading="lazy">
-    </div>
-    <div class="instructor__copy">
-      <p class="eyebrow reveal">Comunicado del instructor</p>
-      <h2 class="display display--lg reveal"><span class="l">Impartido por</span> <span class="b">Luis Tenorio.</span></h2>
-      <p class="instructor__role reveal">Director de <a href="https://agenciat23.com" target="_blank" rel="noopener">agenciat23.com</a></p>
-      <blockquote class="letter reveal">
-        <p>Generar prospectos y citas de forma <strong>rentable y predecible</strong> para el sector inmobiliario es una habilidad que hoy, más que nunca, marca la diferencia.</p>
-        <p>Diseñar y automatizar los embudos adecuados te permite dar resultados sobresalientes a tus clientes, o a tu propio proyecto, sin depender de agencias externas que no dominan este nicho.</p>
-        <p>Aquí comparto el conocimiento que hemos perfeccionado con constructoras, desarrollos y agencias. <strong>Si estás listo para dominar la prospección inmobiliaria, te espero dentro.</strong></p>
-      </blockquote>
-    </div>
-  </div>
-</section>
-
 <!-- ============ FORMULARIO ============ -->
-<section class="section final" id="informes">
-  <img class="brand-iso brand-iso--final" src="assets/brand/acelerads-isotipo.svg" alt="" aria-hidden="true" width="890" height="639" loading="lazy">
-  <div class="container final__inner">
+<section class="final" id="informes">
+  <div class="final__media" aria-hidden="true">
+    <img src="assets/img/foto-ciudad-datos.jpg" alt="" width="2000" height="648" loading="lazy" data-parallax="0.2">
+  </div>
+  <div class="wrap final__grid">
     <div class="final__copy">
-      <p class="eyebrow reveal">Solicita informes</p>
-      <h2 class="display display--xl reveal"><span class="l">Acelera la venta de</span> <span class="b hl">tus proyectos.</span></h2>
+      <p class="label label--line reveal">Solicita informes</p>
+      <h2 class="display display--xl" data-lines><span class="l">Acelera la venta de</span> <span class="b y">tus proyectos.</span></h2>
       <p class="reveal">Llena el formulario y recibe por WhatsApp todos los detalles para tu inscripción. <strong>No te llamaremos.</strong></p>
       <img class="final__box reveal" src="assets/img/caja-acelerads.webp" alt="" width="1111" height="1008" loading="lazy">
     </div>
 
-    <form class="form reveal" id="lead-form" novalidate>
+    <form class="form glass reveal" id="lead-form" novalidate>
       <div class="form__body">
         <div class="field">
           <label for="f-nombre">Nombre y apellido <span aria-hidden="true">*</span></label>
@@ -577,7 +631,7 @@
           <textarea id="f-duda" name="duda" rows="3"></textarea>
         </div>
         <p class="form__note">Curso dirigido exclusivamente a agencias, media buyers y equipos de marketing. No apto para asesores inmobiliarios o brokers.</p>
-        <button class="btn btn--block" type="submit">Enviar <span aria-hidden="true">→</span></button>
+        <button class="btn btn--block" type="submit">Enviar solicitud <span aria-hidden="true">→</span></button>
         <p class="form__status" id="form-status" role="alert" hidden></p>
       </div>
       <div class="form__ok" id="form-ok" tabindex="-1" hidden>
@@ -593,18 +647,24 @@
 
 <!-- ============ FOOTER ============ -->
 <footer class="footer">
-  <div class="container footer__top">
-    <a class="logo logo--lg" href="#top" aria-label="Acelerads Real Estate, volver arriba">
-      <img class="logo__img" src="assets/brand/acelerads-logo.svg" alt="" width="1709" height="346">
+  <div class="wrap footer__top">
+    <a class="footer__logo" href="#top" aria-label="Acelerads Real Estate, volver arriba">
+      <img src="assets/brand/acelerads-logo.svg" alt="" width="1709" height="346">
     </a>
-    <div class="footer__powered">
-      <span class="footer__div" aria-hidden="true"></span>
-      <a href="https://agenciat23.com" target="_blank" rel="noopener" aria-label="Powered by Agencia T23">
-        <img src="assets/brand/powered-by-at23.svg" alt="Powered by at23" width="193" height="22">
-      </a>
-    </div>
+    <p class="footer__claim display"><span class="l">Domina la</span> <span class="b">prospección inmobiliaria.</span></p>
+    <nav class="footer__nav" aria-label="Secciones">
+      <a href="#programa">Entrenamiento</a>
+      <a href="#para-quien">Para quién</a>
+      <a href="#temario">Temario</a>
+      <a href="#sesiones">Sesiones</a>
+      <a href="#instructor">Instructor</a>
+      <a href="#faq">Preguntas</a>
+    </nav>
   </div>
-  <div class="container footer__bottom">
+  <div class="wrap footer__bottom">
+    <a class="footer__powered" href="https://agenciat23.com" target="_blank" rel="noopener" aria-label="Powered by Agencia T23">
+      <img src="assets/brand/powered-by-at23.svg" alt="Powered by at23" width="193" height="22">
+    </a>
     <p>Entrenamiento Acelerads Real Estate: un potenciador de resultados para la prospección y las ventas inmobiliarias.</p>
     <nav aria-label="Legal">
       <a href="https://agenciat23.com/aviso-de-privacidad" target="_blank" rel="noopener">Aviso de privacidad</a>
