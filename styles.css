@@ -247,10 +247,11 @@ section { position: relative; }
 }
 /* Escritorio: dos columnas; todo el contenido a la izquierda y la derecha libre para la foto */
 @media (min-width: 960px) {
-  .hero__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(2rem, 4vw, 4rem); }
+  .hero__inner { container-type: inline-size; padding-top: 120px; padding-bottom: clamp(1.5rem, 3vh, 2.5rem); row-gap: clamp(1.25rem, 3.2vh, 2.25rem); grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); column-gap: clamp(2rem, 4vw, 4rem); }
   .hero__inner > * { grid-column: 1; }
   .hero__media img { object-position: 50% 28%; }
-  .hero__title { font-size: clamp(2.4rem, min(3.3vw, 7.2vh), 4.6rem); }
+  /* El titular llena el ancho de la columna izquierda (~55%) sin invadir la foto */
+  .hero__title { font-size: clamp(2.4rem, min(4.7cqi, 8.6vh), 6.2rem); }
 }
 @keyframes drip { from { transform: translateY(-100%); } to { transform: translateY(260%); } }
 
