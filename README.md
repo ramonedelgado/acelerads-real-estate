@@ -53,7 +53,8 @@ Tokens en `:root`: `--yellow #FFDA00`, `--ink #0A0A0A`, `--paper #F4F3EE`, `--si
 
 | Archivo | Sección |
 |---|---|
-| `foto-skyline.jpg` | Hero |
+| `foto-hero-ejecutivo.jpg` | Hero (el lado derecho queda libre para la persona) |
+| `foto-skyline.jpg` | Sin uso por ahora |
 | `foto-ejecutivo-tablet.jpg` | Entrenamiento premium |
 | `foto-oficina-tablet.jpg` | Banda del video |
 | `foto-mapa-datos.jpg` | Razones (fondo fijo) |

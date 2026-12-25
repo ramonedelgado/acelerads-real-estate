@@ -213,14 +213,14 @@ section { position: relative; }
    ========================================================================== */
 .hero { min-height: max(640px, calc(100svh - var(--top))); display: flex; overflow: hidden; color: var(--on-ink); isolation: isolate; }
 .hero__media { position: absolute; inset: 0; z-index: -2; overflow: hidden; }
-.hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 40% 60%; will-change: transform; }
+.hero__media img { width: 100%; height: 100%; object-fit: cover; object-position: 78% 30%; will-change: transform; }
 .js .hero__media img { animation: heroIn 2.2s var(--ease) both; }
 @keyframes heroIn { from { opacity: 0; scale: 1.12; } to { opacity: 1; scale: 1; } }
 .hero__shade {
   position: absolute; inset: 0; z-index: -1;
   background:
-    linear-gradient(90deg, rgba(10,10,10,.82) 0%, rgba(10,10,10,.5) 45%, rgba(10,10,10,.12) 100%),
-    linear-gradient(0deg, rgba(10,10,10,.85) 0%, rgba(10,10,10,0) 45%),
+    linear-gradient(90deg, rgba(10,10,10,.8) 0%, rgba(10,10,10,.55) 45%, rgba(10,10,10,.1) 75%, rgba(10,10,10,0) 100%),
+    linear-gradient(0deg, rgba(10,10,10,.85) 0%, rgba(10,10,10,0) 40%),
     linear-gradient(180deg, rgba(10,10,10,.55) 0%, rgba(10,10,10,0) 30%);
 }
 .hero__inner {
@@ -228,7 +228,7 @@ section { position: relative; }
   padding: 140px var(--side) clamp(2rem, 4vw, 3rem);
   display: grid; grid-template-columns: minmax(0, 1fr); align-content: end; gap: clamp(1.5rem, 3vw, 2.5rem);
 }
-.hero__title { font-size: clamp(2.15rem, min(5.4vw, 10.5vh), 7rem); }
+.hero__title { font-size: clamp(2rem, 7.4vw, 3.4rem); }
 .hero__title > span { display: block; }
 .hero__card { max-width: 560px; padding: clamp(1.2rem, 2vw, 1.6rem); }
 .hero__row { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-bottom: .9rem; margin-bottom: 1rem; border-bottom: 1px solid rgba(255,255,255,.14); }
@@ -237,20 +237,20 @@ section { position: relative; }
 .hero__facts { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; font-size: .7rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: rgba(245,245,240,.7); }
 .hero__facts li { display: flex; align-items: center; gap: .6em; }
 .hero__facts li::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--yellow); }
-.hero__scroll { display: none; }
+/* Móvil: la persona queda arriba a la derecha; el texto se apoya en el degradado inferior */
+@media (max-width: 959px) {
+  .hero { background: var(--ink); }
+  .hero__media { bottom: auto; height: 72%; }
+  .hero__media img { object-position: 76% 20%; }
+  .hero__shade { background: linear-gradient(0deg, var(--ink) 28%, rgba(10,10,10,.55) 50%, rgba(10,10,10,0) 70%, rgba(10,10,10,.45) 100%); }
+  .hero__inner { padding-top: clamp(300px, 52svh, 460px); }
+}
+/* Escritorio: dos columnas; todo el contenido a la izquierda y la derecha libre para la foto */
 @media (min-width: 960px) {
-  .hero__inner { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "title title" "card facts"; align-items: end; }
-  .hero__title { grid-area: title; }
-  .hero__card { grid-area: card; }
-  .hero__facts { grid-area: facts; flex-direction: column; align-items: flex-end; gap: .7rem; padding-bottom: 4.2rem; }
-  .hero__facts li { flex-direction: row-reverse; }
-  .hero__scroll {
-    position: absolute; right: var(--side); bottom: clamp(2rem, 4vw, 3rem);
-    display: flex; align-items: center; gap: 12px; text-decoration: none;
-    font-size: .66rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: rgba(245,245,240,.7);
-  }
-  .hero__scroll i { position: relative; width: 1px; height: 44px; background: rgba(255,255,255,.25); overflow: hidden; }
-  .hero__scroll i::after { content: ""; position: absolute; left: 0; top: 0; width: 1px; height: 40%; background: var(--yellow); animation: drip 2s var(--ease-2) infinite; }
+  .hero__inner { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: clamp(2rem, 4vw, 4rem); }
+  .hero__inner > * { grid-column: 1; }
+  .hero__media img { object-position: 50% 28%; }
+  .hero__title { font-size: clamp(2.4rem, min(3.3vw, 7.2vh), 4.6rem); }
 }
 @keyframes drip { from { transform: translateY(-100%); } to { transform: translateY(260%); } }
 
@@ -258,7 +258,6 @@ section { position: relative; }
 .js [data-intro] { opacity: 0; transform: translateY(24px); animation: up 1.1s var(--ease) forwards; }
 .js .hero__card[data-intro] { animation-delay: .75s; }
 .js .hero__facts[data-intro] { animation-delay: .95s; }
-.js .hero__scroll[data-intro] { animation-delay: 1.15s; }
 @keyframes up { to { opacity: 1; transform: none; } }
 
 /* ==========================================================================
