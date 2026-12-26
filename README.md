@@ -1,5 +1,13 @@
 # Acelerads Real Estate.
 
+> **Rama `propuesta-unosuite`.** Propuesta alternativa inspirada en la composición de
+> UnoSuite: contenedor de 1240 px, secciones de 140 px, titular a la izquierda (columnas
+> 1.7 : 1) y la persona recortada (`assets/img/hero-persona.png`, recortada con Vision de
+> macOS desde `foto-hero-ejecutivo.jpg`) sobre la ciudad nocturna (`foto-skyline.jpg`
+> oscurecida). Secciones blancas y gris claro, un bloque negro de urgencia y acentos amarillos.
+> El JS de esta rama solo maneja nav, apariciones, el panel de 5 pasos y el formulario.
+> Las tablas de animación de abajo describen la versión de `main`.
+
 Landing page de **Acelerads Real Estate**, el entrenamiento de Agencia T23 para generar prospectos y citas en proyectos inmobiliarios. Powered by AT23.
 
 HTML, CSS y JavaScript vanilla, sin frameworks ni dependencias.
