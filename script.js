@@ -10,6 +10,26 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
+  /* ---------- Hero: parallax del fondo (y leve en la persona) ---------- */
+  var hero = document.querySelector('.hero');
+  var heroBg = document.querySelector('.hero-bg');
+  var heroFig = document.querySelector('.hero-figure');
+  if (hero && heroBg && !reduce) {
+    var ticking = false;
+    var paint = function () {
+      ticking = false;
+      var y = window.scrollY;
+      var h = hero.offsetHeight;
+      if (y > h) return;
+      heroBg.style.translate = '0 ' + (y * 0.4).toFixed(1) + 'px';
+      if (heroFig) heroFig.style.translate = '0 ' + (y * 0.12).toFixed(1) + 'px';
+    };
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(paint); }
+    }, { passive: true });
+    paint();
+  }
+
   /* ---------- Apariciones ---------- */
   var items = Array.prototype.slice.call(document.querySelectorAll('.rv'));
   if (reduce || !('IntersectionObserver' in window)) {

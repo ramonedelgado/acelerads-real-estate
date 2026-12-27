@@ -85,25 +85,25 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 19px; line-height: 1
 /* ---------- HERO: ciudad nocturna + persona recortada ---------- */
 .hero { min-height: 100vh; min-height: 100svh; padding: 0; display: flex; align-items: center; overflow: hidden; background: var(--ink); color: #fff; isolation: isolate; }
 .hero-bg {
-  position: absolute; inset: 0; z-index: -1;
-  background: url("assets/img/foto-skyline.jpg") right center / cover no-repeat;
-  filter: brightness(.62) saturate(1.1) hue-rotate(-8deg);
+  position: absolute; inset: -6% 0 -18% 0; z-index: -1;
+  background: url("assets/img/hero-ciudad-noche.webp") 70% center / cover no-repeat;
   transform: scale(1.04); animation: drift 18s ease-in-out infinite alternate;
+  will-change: translate;
 }
 @keyframes drift { to { transform: scale(1.08) translateX(-1%); } }
 /* Noche: cielo más oscuro arriba, legibilidad a la izquierda y fundido a negro abajo */
 .hero::before {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background:
-    linear-gradient(90deg, rgba(10,10,10,.88) 0%, rgba(10,10,10,.6) 38%, rgba(10,10,10,.05) 70%),
-    linear-gradient(180deg, rgba(4,8,22,.7) 0%, rgba(4,8,22,0) 45%);
+    linear-gradient(90deg, rgba(10,10,10,.82) 0%, rgba(10,10,10,.45) 40%, rgba(10,10,10,0) 68%),
+    linear-gradient(180deg, rgba(10,10,10,.55) 0%, rgba(10,10,10,0) 30%);
 }
 .hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 38%; background: linear-gradient(to bottom, rgba(10,10,10,0), var(--ink) 92%); pointer-events: none; z-index: 1; }
 .hero-figure {
   position: absolute; z-index: 1; bottom: 0; right: max(8px, calc((100% - var(--max)) / 2 + 12px));
-  height: min(90%, 940px); width: auto; max-width: none; pointer-events: none; user-select: none;
-  -webkit-mask-image: linear-gradient(#000 72%, transparent 98%); mask-image: linear-gradient(#000 72%, transparent 98%);
-  animation: rise 1.4s var(--ease) both;
+  height: min(88%, 900px); width: auto; max-width: none; pointer-events: none; user-select: none;
+  -webkit-mask-image: linear-gradient(#000 80%, transparent 99%); mask-image: linear-gradient(#000 80%, transparent 99%);
+  animation: rise 1.4s var(--ease) both; will-change: translate;
 }
 @keyframes rise { from { opacity: 0; transform: translateY(40px); } }
 .hero .wrap { position: relative; z-index: 2; width: 100%; padding-top: 120px; padding-bottom: 180px; display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); }
@@ -413,7 +413,7 @@ footer { padding: 80px 0 40px; background: #050505; border-top: 1px solid var(--
   .nav-cta .btn { height: 38px; padding: 0 16px; font-size: 13px; }
   /* Hero móvil: la persona arriba sobre la ciudad, el texto debajo sobre el fundido a negro */
   .hero { min-height: 0; align-items: flex-start; }
-  .hero-bg { background-position: 70% top; background-size: auto calc(100vw * 1.25); background-color: var(--fg); transform: none; animation: none; }
+  .hero-bg { background-position: 70% top; background-size: auto calc(100vw * 1.25); background-color: var(--ink); transform: none; animation: none; inset: 0; }
   .hero::before { background: linear-gradient(180deg, rgba(4,8,22,.6) 0%, rgba(4,8,22,0) 30%); }
   .hero-figure { z-index: 1; top: 70px; bottom: auto; right: 50%; width: auto; height: calc(100vw * 1.12); margin-right: calc(100vw * -.42); animation: none; }
   .hero::after { top: calc(100vw * .7); bottom: auto; height: calc(100vw * .62); background: linear-gradient(rgba(10,10,10,0), var(--ink) 62%); }
