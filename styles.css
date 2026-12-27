@@ -195,17 +195,11 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 19px; line-height: 1
 .pillar p { font-size: 15px; color: var(--ink-2); line-height: 1.5; }
 .pillar p strong { color: var(--fg); }
 /* Hover de marca: tarjeta amarilla con brillo dorado */
-.pillar:hover { transform: translateY(-4px); background: var(--yellow); border-color: var(--yellow); box-shadow: 0 0 0 1px var(--yellow), 0 18px 50px -12px rgba(255, 196, 0, .65); }
-.pillar:hover, .pillar:hover p, .pillar:hover p strong, .pillar:hover .n { color: var(--ink); }
-.pillar.key { background: linear-gradient(160deg, #26262A, #050505); color: #fff; border: 1px solid rgba(255, 218, 0, .35); }
-.pillar.key .n { color: var(--yellow); }
-.pillar.key p { color: rgba(255, 255, 255, .78); }
-.pillar.key p strong { color: #fff; }
-.pillar.key::after { content: ""; position: absolute; right: -90px; top: -90px; width: 240px; height: 240px; border-radius: 50%; background: radial-gradient(circle, rgba(255, 218, 0, .4), transparent 65%); }
-.pillar.key:hover { background: var(--ink); box-shadow: 0 0 0 1px var(--yellow), 0 18px 50px -12px rgba(255, 196, 0, .55); }
-.pillar.key:hover, .pillar.key:hover p { color: rgba(255, 255, 255, .78); }
-.pillar.key:hover p strong { color: #fff; }
-.pillar.key:hover .n { color: var(--yellow); }
+/* Las 4 tarjetas comparten el efecto: negro, borde amarillo, brillo dorado y halo en la esquina */
+.pillar::after { content: ""; position: absolute; right: -90px; top: -90px; width: 240px; height: 240px; border-radius: 50%; background: radial-gradient(circle, rgba(255, 218, 0, .4), transparent 65%); opacity: 0; transition: opacity .45s; pointer-events: none; }
+.pillar:hover { transform: translateY(-4px); background: linear-gradient(160deg, #1A1A1D, #050505); border-color: var(--yellow); box-shadow: 0 0 0 1px var(--yellow), 0 18px 50px -12px rgba(255, 196, 0, .55); }
+.pillar:hover::after { opacity: 1; }
+.pillar:hover p { color: rgba(255, 255, 255, .78); }
 
 /* ---------- Encabezado de sección ---------- */
 .sec-head { display: grid; grid-template-columns: 1.2fr .8fr; gap: 64px; align-items: end; margin-bottom: 72px; }
