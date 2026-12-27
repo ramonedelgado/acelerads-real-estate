@@ -165,8 +165,8 @@ h3 { font-family: var(--sans); font-weight: 700; font-size: 19px; line-height: 1
 
 /* ---------- Método (bloque oscuro con foto) ---------- */
 .method { padding: 0; overflow: hidden; background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%); }
-.method-hero { position: relative; min-height: 720px; display: flex; align-items: center; background: var(--ink); color: #fff; }
-.method-bg { position: absolute; inset: 0; background: url("assets/img/foto-ejecutivo-tablet.jpg") left center / cover no-repeat; }
+.method-hero { position: relative; min-height: 720px; display: flex; align-items: center; background: var(--ink); color: #fff; overflow: hidden; }
+.method-bg { position: absolute; inset: -16% 0 -16% -8%; background: url("assets/img/foto-ejecutivo-tablet.jpg") left center / cover no-repeat; will-change: translate; }
 .method-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10,10,10,0) 25%, rgba(10,10,10,.82) 58%, var(--ink) 80%); z-index: 1; }
 .method-hero::after { content: ""; position: absolute; inset: auto 0 0 0; height: 30%; background: linear-gradient(rgba(10,10,10,0), rgba(10,10,10,.6)); z-index: 1; }
 .method-hero .wrap { position: relative; z-index: 2; width: 100%; display: flex; justify-content: flex-end; }
@@ -432,7 +432,7 @@ footer { padding: 80px 0 40px; background: #050505; border-top: 1px solid var(--
   .mod .n { width: 38px; height: 38px; }
   .mod .go { display: none; }
   .method-hero { min-height: 0; align-items: flex-start; }
-  .method-bg { background: url("assets/img/foto-ejecutivo-tablet.jpg") 22% top / auto calc(100vw * 1.05) no-repeat; }
+  .method-bg { inset: 0; translate: none !important; background: url("assets/img/foto-ejecutivo-tablet.jpg") 22% top / auto calc(100vw * 1.05) no-repeat; }
   .method-hero::before { background: linear-gradient(180deg, rgba(10,10,10,0) calc(100vw * .55), var(--ink) calc(100vw * 1.02)); }
   .method-copy { max-width: 100%; padding: calc(100vw * .9) 0 80px; }
   .paths { margin: 56px 0 96px; }

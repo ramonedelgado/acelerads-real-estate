@@ -30,6 +30,25 @@
     paint();
   }
 
+  /* ---------- Parallax de la foto de "Lo que vas a lograr" ---------- */
+  var mHero = document.querySelector('.method-hero');
+  var mBg = document.querySelector('.method-bg');
+  if (mHero && mBg && !reduce) {
+    var mTick = false;
+    var mPaint = function () {
+      mTick = false;
+      var r = mHero.getBoundingClientRect();
+      if (r.bottom < 0 || r.top > window.innerHeight) return;
+      var d = (r.top + r.height / 2) - window.innerHeight / 2;
+      mBg.style.translate = '0 ' + (d * -0.14).toFixed(1) + 'px';
+    };
+    window.addEventListener('scroll', function () {
+      if (!mTick) { mTick = true; window.requestAnimationFrame(mPaint); }
+    }, { passive: true });
+    window.addEventListener('resize', mPaint);
+    mPaint();
+  }
+
   /* ---------- Apariciones ---------- */
   var items = Array.prototype.slice.call(document.querySelectorAll('.rv'));
   if (reduce || !('IntersectionObserver' in window)) {
