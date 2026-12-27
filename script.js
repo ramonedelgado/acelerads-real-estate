@@ -30,23 +30,26 @@
     paint();
   }
 
-  /* ---------- Parallax de la foto de "Lo que vas a lograr" ---------- */
-  var mHero = document.querySelector('.method-hero');
-  var mBg = document.querySelector('.method-bg');
-  if (mHero && mBg && !reduce) {
-    var mTick = false;
-    var mPaint = function () {
-      mTick = false;
-      var r = mHero.getBoundingClientRect();
-      if (r.bottom < 0 || r.top > window.innerHeight) return;
-      var d = (r.top + r.height / 2) - window.innerHeight / 2;
-      mBg.style.translate = '0 ' + (d * -0.14).toFixed(1) + 'px';
+  /* ---------- Parallax de fondos de sección ("Lo que vas a lograr" e instructor) ---------- */
+  var layers = [['.method-hero', '.method-bg'], ['.instructor', '.instructor-bg']].map(function (p) {
+    return { box: document.querySelector(p[0]), bg: document.querySelector(p[1]) };
+  }).filter(function (l) { return l.box && l.bg; });
+  if (layers.length && !reduce) {
+    var pTick = false;
+    var pPaint = function () {
+      pTick = false;
+      layers.forEach(function (l) {
+        var r = l.box.getBoundingClientRect();
+        if (r.bottom < 0 || r.top > window.innerHeight) return;
+        var d = (r.top + r.height / 2) - window.innerHeight / 2;
+        l.bg.style.translate = '0 ' + (d * -0.14).toFixed(1) + 'px';
+      });
     };
     window.addEventListener('scroll', function () {
-      if (!mTick) { mTick = true; window.requestAnimationFrame(mPaint); }
+      if (!pTick) { pTick = true; window.requestAnimationFrame(pPaint); }
     }, { passive: true });
-    window.addEventListener('resize', mPaint);
-    mPaint();
+    window.addEventListener('resize', pPaint);
+    pPaint();
   }
 
   /* ---------- Apariciones ---------- */
